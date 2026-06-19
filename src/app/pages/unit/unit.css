@@ -1,0 +1,204 @@
+.container {
+    padding: 10px;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Steps Component */
+nz-steps {
+    margin-bottom: 32px;
+    padding: 0 16px;
+}
+
+nz-step {
+    cursor: pointer;
+}
+
+/* Steps Content */
+.steps-content {
+    margin-top: 20px;
+    min-height: 700px;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+/* Step Header */
+.step-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.step-header h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1890ff;
+    margin-bottom: 5px;
+}
+
+.step-header p {
+    color: #666;
+    font-size: 14px;
+}
+
+.next-button-container {
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-between;
+}
+
+
+/* Data Container */
+.data-container {
+    background: white;
+    border-radius: 8px;
+    padding: 10px;
+    border: 1px solid #e8e8e8;
+}
+
+.data-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.data-header h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1890ff;
+    margin-bottom: 5px;
+}
+
+.data-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #1890ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+}
+
+.next-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 80px;
+    background: #1890ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* Split Sidebar Grid Engine Layout */
+.api-split-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    background: #ffffff;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+/* Left Side: Endpoint Panel Items Group */
+.api-list-sidebar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #f0f0f0;
+    padding-right: 16px;
+}
+
+.api-list-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    margin-bottom: 4px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.api-list-item:hover {
+    background-color: #f5f5f5;
+}
+
+/* Active Tab Blue Background Frame (Matches Screenshot Selection) */
+.api-list-item.api-active-selected {
+    background-color: #e6f7ff;
+    border-left: 3px solid #1890ff;
+    font-weight: 500;
+}
+
+/* GET Tag styling indicator */
+/* GET - Deep Orange / Coral */
+.http-method-get {
+    color: #fa541c;
+    font-weight: bold;
+    margin-right: 12px;
+    min-width: 32px;
+    text-transform: uppercase;
+}
+
+/* POST - Bright Blue */
+.http-method-post {
+    color: #2f54eb;
+    font-weight: bold;
+    margin-right: 12px;
+    min-width: 32px;
+    text-transform: uppercase;
+}
+
+/* PUT - Mustard Gold / Amber */
+.http-method-put {
+    color: #faad14;
+    font-weight: bold;
+    margin-right: 12px;
+    min-width: 32px;
+    text-transform: uppercase;
+}
+
+/* DELETE - Crimson Red */
+.http-method-delete {
+    color: #ff4d4f;
+    font-weight: bold;
+    margin-right: 12px;
+    min-width: 32px;
+    text-transform: uppercase;
+}
+
+.api-path-text {
+    color: #262626;
+}
+
+/* Right Side Form Processing layout Panel */
+.api-form-card-panel {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    min-height: 320px;
+}
+
+.case-form-wrapper {
+    max-width: 400px;
+    margin: 0 auto;
+}

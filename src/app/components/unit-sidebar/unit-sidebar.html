@@ -1,0 +1,47 @@
+<nz-layout class="app-layout">
+    <nz-sider class="menu-sidebar" nzCollapsible nzWidth="256px" nzBreakpoint="md" [(nzCollapsed)]="isCollapsed"
+        [nzTrigger]="null">
+        <div class="sidebar-logo">
+            <a>
+                <nz-icon nzType="arrow-left" (click)="navigateTo('/support')" />
+                <h1>Unit</h1>
+            </a>
+        </div>
+
+        <div class="sidebar-search-container" *ngIf="!isCollapsed" style="padding: 10px 16px;">
+            <nz-input-group [nzPrefix]="prefixIconSearch">
+                <input type="text" nz-input placeholder="Search issues..." [(ngModel)]="searchQuery" />
+            </nz-input-group>
+            <ng-template #prefixIconSearch>
+                <nz-icon nzType="search" />
+            </ng-template>
+        </div>
+
+        <ul nz-menu nzTheme="dark" nzMode="inline" [nzInlineCollapsed]="isCollapsed">
+            <li nz-menu-item *ngFor="let item of filteredMenuItems" 
+                [routerLink]="[item.route, item.id]"
+                routerLinkActive="ant-menu-item-selected">
+                <span>{{ item.label }}</span>
+            </li>
+
+            <li nz-menu-item *ngIf="filteredMenuItems.length === 0" nzDisabled style="text-align: center; color: #888;">
+                <span style="color: #ffffff;">No issues found</span>
+            </li>
+        </ul>
+    </nz-sider>
+
+    <nz-layout>
+        <nz-header>
+            <div class="app-header">
+                <span class="header-trigger" (click)="isCollapsed = !isCollapsed">
+                    <nz-icon class="trigger" [nzType]="isCollapsed ? 'menu-unfold' : 'menu-fold'" />
+                </span>
+            </div>
+        </nz-header>
+        <nz-content>
+            <div class="inner-content">
+                <router-outlet></router-outlet>
+            </div>
+        </nz-content>
+    </nz-layout>
+</nz-layout>
